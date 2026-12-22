@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this result, please cite it as below."
+type: software
+title: "A new upper bound for the Zarankiewicz number z(14,20;3,3)"
+authors:
+  - family-names: "Le"
+    given-names: "Son"
+    affiliation: "University of California, Santa Cruz"
+version: 1.0.0
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/s0nle/z14x20-133"

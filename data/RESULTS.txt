@@ -1,0 +1,39 @@
+Summary of the three claimed runs. Check it with: python verify_data.py
+
+Sources (sha256)
+ef72ce5db576b86a14e0478bdfb71741f2d2419cbf63741fcb3c392c598dd67b  src/rowsearch.c  (program 1)
+b9a992fe577613d6d8de97f7d8815ee0bcd5d8438211429b761ed13aa45d576e  src/second.cpp  (program 2)
+
+Runs (one laptop, Intel Core Ultra 7 258V, 6 processes; 21 December 2026)
+
+data/program1_14x20_T134.csv.gz
+  program 1, 14x20 with 134 ones, rows >= 9, columns >= 6, prof=0
+  starting shapes 272,880, each finished exactly once
+  rows tried      12,262,642,748
+  grids found     0
+  CPU-hours       2.60 (sum of the per-shape times)
+  wall time       26.6 min
+
+data/program2_14x20_T134.csv.gz
+  program 2, 14x20 with 134 ones, rows >= 9, columns >= 6
+  starting shapes 287,300, each finished exactly once
+  rows tried      13,998,268,658
+  grids found     0
+  CPU-hours       2.48 (sum of the per-shape times)
+  wall time       26.1 min
+
+data/program1_13x20_T126.csv.gz
+  program 1, 13x20 with 126 ones, rows >= 6, columns >= 6, prof=0
+  starting shapes 47,889, each finished exactly once
+  rows tried      282,626,921
+  grids found     0
+  CPU-hours       0.11 (sum of the per-shape times)
+  wall time       1.3 min
+
+Columns
+  shape       index of the starting shape (the first 5 rows), counted from 0
+  seconds     time spent on this shape
+  rows_tried  candidate rows tried below this shape
+  kept        partial grids kept below this shape
+  grids       complete grids found
+  kept_rowsK  kept partial grids with K rows (program 1 only)

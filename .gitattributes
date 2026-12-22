@@ -1,0 +1,2 @@
+# keep the sources byte-identical (their sha256 is quoted in data/RESULTS.txt)
+src/* -text

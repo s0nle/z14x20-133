@@ -1,0 +1,18 @@
+{
+  "upload_type": "software",
+  "title": "A new upper bound for the Zarankiewicz number z(14,20;3,3)",
+  "description": "This repository contains a computer proof that no 14×20 matrix of 0s and 1s with 134 ones is free of 3×3 all-ones submatrices. So z(14,20;3,3) ≤ 133, improving the previous upper bound of 134; the best known lower bound is 131. It contains two search programs, the written completeness argument and the per-shape records of the runs. The proof uses earlier upper bounds by other authors, listed in the README, and relies on the programs being correct: there is no machine-checkable certificate, and no independent person has reviewed it yet.",
+  "creators": [{"name": "Le, Son", "affiliation": "University of California, Santa Cruz"}],
+  "keywords": ["Zarankiewicz problem", "extremal graph theory", "K3,3-free", "combinatorics"],
+  "license": "mit",
+  "version": "1.0.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {"identifier": "https://github.com/joaoamaro70/zarankiewicz", "relation": "references"},
+    {"identifier": "10.5281/zenodo.24514126", "relation": "references"},
+    {"identifier": "10.5281/zenodo.23637633", "relation": "references"},
+    {"identifier": "10.5281/zenodo.25012034", "relation": "references"},
+    {"identifier": "arXiv:2608.08154", "relation": "references"},
+    {"identifier": "arXiv:2608.08549", "relation": "references"}
+  ]
+}
