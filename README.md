@@ -1,5 +1,7 @@
 # A new upper bound: z(14,20;3,3) ≤ 133
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25520098.svg)](https://doi.org/10.5281/zenodo.25520098)
+
 This repository contains a computer proof that no 14×20 matrix of 0s and 1s with 134 ones is free of 3×3 all-ones submatrices. So z(14,20;3,3) ≤ 133, improving the previous upper bound of 134. With the known lower bound, **131 ≤ z(14,20;3,3) ≤ 133**.
 
 The proof uses earlier upper bounds by other authors ([listed here](#what-the-result-depends-on)) and relies on the search programs being correct. It has no machine-checkable certificate, and no independent person has reviewed it yet. See [What is not claimed](#what-is-not-claimed).
@@ -132,7 +134,7 @@ Son Le, Undergraduate, University of California, Santa Cruz
 
 ## Citation
 
-Son Le (2026). *A new upper bound for the Zarankiewicz number z(14,20;3,3)* (version 1.0.0) [Computer software].
+Son Le (2026). *A new upper bound for the Zarankiewicz number z(14,20;3,3)* (version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25520098
 
 ## License
 

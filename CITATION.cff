@@ -8,5 +8,6 @@ authors:
     affiliation: "University of California, Santa Cruz"
 version: 1.0.0
 date-released: 2026-12-22
+doi: 10.5281/zenodo.25520098
 license: MIT
 repository-code: "https://github.com/s0nle/z14x20-133"
