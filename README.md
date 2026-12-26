@@ -12,7 +12,7 @@ z(14,20;3,3) is the largest number of 1s in a 14×20 matrix of 0s and 1s with no
 
 ## Prior bounds
 
-- **131 ≤ z(14,20;3,3) ≤ 134** is from [joaoamaro70/zarankiewicz](https://github.com/joaoamaro70/zarankiewicz). The grid with 131 ones is [results/Z_14_20.txt](https://github.com/joaoamaro70/zarankiewicz/blob/main/results/Z_14_20.txt) there. It is not copied here.
+- **131 ≤ z(14,20;3,3) ≤ 134** is from [joaoamaro70/zarankiewicz](https://github.com/joaoamaro70/zarankiewicz). The grid with 131 ones is [results/Z_14_20.txt](https://github.com/joaoamaro70/zarankiewicz/blob/main/results/Z_14_20.txt) there. It is not copied here. The first grid with 131 ones that we know of is older: B. Borsik, [Z14_20_3_3_131.txt](https://github.com/balazsborsik/Zarankiewicz/blob/main/output/K33/graphs/Z14_20_3_3_131.txt), published in October 2025. (Added on 26 December 2026.)
 
 ## How the proof works
 
